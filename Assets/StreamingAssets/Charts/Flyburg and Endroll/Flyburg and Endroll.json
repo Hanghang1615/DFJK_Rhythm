@@ -1,0 +1,3670 @@
+{
+    "bpm": 180,
+    "offset": 0.0,
+    "chartName": "Flyburg and Endroll",
+    "chartLevel": 12,
+    "levelCreator": "Hang",
+    "score": "0992783",
+    "datas": [
+        {
+            "noteList": [
+                {
+                    "startTime": 5.833333492279053,
+                    "endTime": 5.833333492279053,
+                    "type": 0
+                },
+                {
+                    "startTime": 6.333333492279053,
+                    "endTime": 6.333333492279053,
+                    "type": 0
+                },
+                {
+                    "startTime": 6.666666507720947,
+                    "endTime": 6.666666507720947,
+                    "type": 0
+                },
+                {
+                    "startTime": 15.666666984558106,
+                    "endTime": 15.666666984558106,
+                    "type": 0
+                },
+                {
+                    "startTime": 16.16666603088379,
+                    "endTime": 16.16666603088379,
+                    "type": 0
+                },
+                {
+                    "startTime": 7.0,
+                    "endTime": 7.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 15.0,
+                    "endTime": 15.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 21.66666603088379,
+                    "endTime": 21.66666603088379,
+                    "type": 0
+                },
+                {
+                    "startTime": 22.000001907348634,
+                    "endTime": 22.666667938232423,
+                    "type": 1
+                },
+                {
+                    "startTime": 24.666667938232423,
+                    "endTime": 25.33333396911621,
+                    "type": 1
+                },
+                {
+                    "startTime": 26.333335876464845,
+                    "endTime": 26.333335876464845,
+                    "type": 0
+                },
+                {
+                    "startTime": 26.833335876464845,
+                    "endTime": 26.833335876464845,
+                    "type": 0
+                },
+                {
+                    "startTime": 29.83333396911621,
+                    "endTime": 30.5,
+                    "type": 1
+                },
+                {
+                    "startTime": 32.333335876464847,
+                    "endTime": 32.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 33.0,
+                    "endTime": 33.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 36.66666793823242,
+                    "endTime": 37.33333206176758,
+                    "type": 1
+                },
+                {
+                    "startTime": 38.16666793823242,
+                    "endTime": 38.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 38.5,
+                    "endTime": 39.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 41.000003814697269,
+                    "endTime": 41.000003814697269,
+                    "type": 0
+                },
+                {
+                    "startTime": 43.0,
+                    "endTime": 43.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 43.16666793823242,
+                    "endTime": 43.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 47.0,
+                    "endTime": 47.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 47.33333206176758,
+                    "endTime": 49.333335876464847,
+                    "type": 1
+                },
+                {
+                    "startTime": 51.33333206176758,
+                    "endTime": 51.33333206176758,
+                    "type": 0
+                },
+                {
+                    "startTime": 53.0,
+                    "endTime": 53.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 50.0,
+                    "endTime": 50.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 52.16666793823242,
+                    "endTime": 52.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 55.0,
+                    "endTime": 55.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 55.333335876464847,
+                    "endTime": 55.833335876464847,
+                    "type": 1
+                },
+                {
+                    "startTime": 57.66666793823242,
+                    "endTime": 58.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 62.333335876464847,
+                    "endTime": 62.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 63.333335876464847,
+                    "endTime": 63.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 64.16666412353516,
+                    "endTime": 65.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 66.5,
+                    "endTime": 66.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 67.66667175292969,
+                    "endTime": 67.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 68.66666412353516,
+                    "endTime": 68.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 69.16666412353516,
+                    "endTime": 69.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 70.0,
+                    "endTime": 70.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 70.5,
+                    "endTime": 70.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 71.33333587646485,
+                    "endTime": 71.5,
+                    "type": 1
+                },
+                {
+                    "startTime": 74.66667175292969,
+                    "endTime": 74.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 87.08333587646485,
+                    "endTime": 87.08333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 89.83333587646485,
+                    "endTime": 89.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 91.25000762939453,
+                    "endTime": 91.25000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 90.00000762939453,
+                    "endTime": 90.83333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 92.66666412353516,
+                    "endTime": 94.66666412353516,
+                    "type": 1
+                },
+                {
+                    "startTime": 33.16666793823242,
+                    "endTime": 33.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 102.83333587646485,
+                    "endTime": 102.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 104.33333587646485,
+                    "endTime": 104.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 104.66667175292969,
+                    "endTime": 106.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 110.33333587646485,
+                    "endTime": 110.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 110.83334350585938,
+                    "endTime": 110.83334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 111.5,
+                    "endTime": 111.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 113.66666412353516,
+                    "endTime": 113.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 115.33333587646485,
+                    "endTime": 115.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 117.66667175292969,
+                    "endTime": 117.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 118.66666412353516,
+                    "endTime": 118.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 120.33333587646485,
+                    "endTime": 120.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 123.66667175292969,
+                    "endTime": 123.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 124.66666412353516,
+                    "endTime": 124.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 125.33334350585938,
+                    "endTime": 125.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 125.0,
+                    "endTime": 125.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 126.33332824707031,
+                    "endTime": 126.33332824707031,
+                    "type": 0
+                },
+                {
+                    "startTime": 127.0,
+                    "endTime": 127.33332824707031,
+                    "type": 1
+                },
+                {
+                    "startTime": 128.0,
+                    "endTime": 128.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 128.6666717529297,
+                    "endTime": 128.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 130.0,
+                    "endTime": 130.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 131.0,
+                    "endTime": 132.33334350585938,
+                    "type": 1
+                },
+                {
+                    "startTime": 132.6666717529297,
+                    "endTime": 132.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.3333282470703,
+                    "endTime": 133.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.5,
+                    "endTime": 133.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.0,
+                    "endTime": 134.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.5,
+                    "endTime": 134.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.0,
+                    "endTime": 135.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.5,
+                    "endTime": 137.0,
+                    "type": 1
+                }
+            ],
+            "trackEventList": [
+                {
+                    "startTime": -2.0,
+                    "endTime": 0.0,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 0.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 0.0,
+                    "endTime": 0.0,
+                    "type": 0,
+                    "startValue": -650.0,
+                    "endValue": -650.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 0.05000000074505806,
+                    "endTime": 0.05000000074505806,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 3.3333332538604738,
+                    "endTime": 4.0,
+                    "type": 0,
+                    "startValue": -650.0,
+                    "endValue": -300.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 6.0,
+                    "endTime": 6.666666507720947,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -400.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 6.666666507720947,
+                    "endTime": 7.333333492279053,
+                    "type": 0,
+                    "startValue": -400.0,
+                    "endValue": -300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 7.333333492279053,
+                    "endTime": 8.0,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -200.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.666666984558106,
+                    "type": 0,
+                    "startValue": -200.0,
+                    "endValue": -300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.666666984558106,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 0.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 8.670000076293946,
+                    "endTime": 8.670000076293946,
+                    "type": 0,
+                    "startValue": -650.0,
+                    "endValue": -650.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 12.670000076293946,
+                    "endTime": 12.670000076293946,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 12.670000076293946,
+                    "endTime": 12.670000076293946,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -300.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 12.829999923706055,
+                    "endTime": 12.829999923706055,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.0,
+                    "endTime": 13.0,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.170000076293946,
+                    "endTime": 13.170000076293946,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.329999923706055,
+                    "endTime": 13.329999923706055,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.420000076293946,
+                    "endTime": 13.420000076293946,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.5,
+                    "endTime": 13.5,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.579999923706055,
+                    "endTime": 13.579999923706055,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.670000076293946,
+                    "endTime": 13.670000076293946,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.75,
+                    "endTime": 13.75,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.829999923706055,
+                    "endTime": 13.829999923706055,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.920000076293946,
+                    "endTime": 13.920000076293946,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 14.0,
+                    "endTime": 14.666667938232422,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -400.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 14.0,
+                    "endTime": 14.0,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 22.000001907348634,
+                    "endTime": 22.666667938232423,
+                    "type": 0,
+                    "startValue": -400.0,
+                    "endValue": -100.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 22.666667938232423,
+                    "endTime": 23.33333396911621,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -400.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 24.666667938232423,
+                    "endTime": 25.33333396911621,
+                    "type": 0,
+                    "startValue": -400.0,
+                    "endValue": -300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.0,
+                    "endTime": 33.16666793823242,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.16666793823242,
+                    "endTime": 33.33333206176758,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 36.66666793823242,
+                    "endTime": 37.33333206176758,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": 100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 37.333335876464847,
+                    "endTime": 38.0,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -300.0,
+                    "EasID": 1
+                },
+                {
+                    "startTime": 39.333335876464847,
+                    "endTime": 40.0,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -450.0,
+                    "EasID": 11
+                },
+                {
+                    "startTime": 39.66666793823242,
+                    "endTime": 40.0,
+                    "type": 2,
+                    "startValue": 0.0,
+                    "endValue": 15.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 40.16666793823242,
+                    "endTime": 40.5,
+                    "type": 2,
+                    "startValue": 15.0,
+                    "endValue": 0.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 40.5,
+                    "endTime": 41.16666793823242,
+                    "type": 0,
+                    "startValue": -450.0,
+                    "endValue": -300.0,
+                    "EasID": 11
+                },
+                {
+                    "startTime": 42.0,
+                    "endTime": 42.66667175292969,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -450.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 47.333335876464847,
+                    "endTime": 48.333335876464847,
+                    "type": 0,
+                    "startValue": -450.0,
+                    "endValue": 0.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 48.333335876464847,
+                    "endTime": 49.33333206176758,
+                    "type": 0,
+                    "startValue": 0.0,
+                    "endValue": -300.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 50.000003814697269,
+                    "endTime": 51.0,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -150.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 51.333335876464847,
+                    "endTime": 52.66666793823242,
+                    "type": 0,
+                    "startValue": -150.0,
+                    "endValue": -450.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 57.66667175292969,
+                    "endTime": 60.0,
+                    "type": 0,
+                    "startValue": -450.0,
+                    "endValue": -300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 60.66667175292969,
+                    "endTime": 61.66666793823242,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -450.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 66.0,
+                    "endTime": 67.33333587646485,
+                    "type": 0,
+                    "startValue": -450.0,
+                    "endValue": -150.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 68.33333587646485,
+                    "endTime": 69.66666412353516,
+                    "type": 0,
+                    "startValue": -150.0,
+                    "endValue": -300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 72.33333587646485,
+                    "endTime": 72.83333587646485,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 72.83333587646485,
+                    "endTime": 74.16666412353516,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 74.66666412353516,
+                    "endTime": 74.83333587646485,
+                    "type": 0,
+                    "startValue": -1000.0,
+                    "endValue": -1000.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 85.5,
+                    "endTime": 86.0,
+                    "type": 1,
+                    "startValue": 200.0,
+                    "endValue": 200.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 85.5,
+                    "endTime": 86.0,
+                    "type": 2,
+                    "startValue": 90.0,
+                    "endValue": 90.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 85.5,
+                    "endTime": 86.83333587646485,
+                    "type": 0,
+                    "startValue": -700.0,
+                    "endValue": 200.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 94.0,
+                    "endTime": 95.33333587646485,
+                    "type": 0,
+                    "startValue": 200.0,
+                    "endValue": -700.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 100.66666412353516,
+                    "type": 0,
+                    "startValue": -700.0,
+                    "endValue": -450.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 96.16666412353516,
+                    "type": 5,
+                    "startValue": 350.0,
+                    "endValue": 350.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 96.00000762939453,
+                    "endTime": 96.16667175292969,
+                    "type": 1,
+                    "startValue": -200.0,
+                    "endValue": -200.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 96.00000762939453,
+                    "endTime": 96.16667175292969,
+                    "type": 2,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 104.66667175292969,
+                    "endTime": 105.66667175292969,
+                    "type": 0,
+                    "startValue": -450.0,
+                    "endValue": 0.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 105.66666412353516,
+                    "endTime": 106.66667175292969,
+                    "type": 0,
+                    "startValue": 0.0,
+                    "endValue": -300.0,
+                    "EasID": 1
+                },
+                {
+                    "startTime": 106.83333587646485,
+                    "endTime": 107.0,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 113.66667175292969,
+                    "endTime": 114.33333587646485,
+                    "type": 0,
+                    "startValue": -250.0,
+                    "endValue": -300.0,
+                    "EasID": 26
+                },
+                {
+                    "startTime": 115.33333587646485,
+                    "endTime": 116.00000762939453,
+                    "type": 0,
+                    "startValue": -250.0,
+                    "endValue": -300.0,
+                    "EasID": 26
+                },
+                {
+                    "startTime": 116.66667175292969,
+                    "endTime": 116.83333587646485,
+                    "type": 5,
+                    "startValue": 300.0,
+                    "endValue": 300.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 117.66666412353516,
+                    "endTime": 119.00000762939453,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -450.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 122.5,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 123.0,
+                    "type": 0,
+                    "startValue": -450.0,
+                    "endValue": -300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 135.5,
+                    "endTime": 137.5,
+                    "type": 1,
+                    "startValue": -200.0,
+                    "endValue": 400.0,
+                    "EasID": 4
+                }
+            ]
+        },
+        {
+            "noteList": [
+                {
+                    "startTime": 0.6666666865348816,
+                    "endTime": 0.6666666865348816,
+                    "type": 0
+                },
+                {
+                    "startTime": 1.6666666269302369,
+                    "endTime": 1.6666666269302369,
+                    "type": 0
+                },
+                {
+                    "startTime": 2.0,
+                    "endTime": 2.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 2.3333332538604738,
+                    "endTime": 2.3333332538604738,
+                    "type": 0
+                },
+                {
+                    "startTime": 2.6666667461395265,
+                    "endTime": 2.6666667461395265,
+                    "type": 0
+                },
+                {
+                    "startTime": 3.3333332538604738,
+                    "endTime": 4.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 4.666666507720947,
+                    "endTime": 5.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 5.25,
+                    "endTime": 5.25,
+                    "type": 0
+                },
+                {
+                    "startTime": 5.666666507720947,
+                    "endTime": 5.666666507720947,
+                    "type": 0
+                },
+                {
+                    "startTime": 6.0,
+                    "endTime": 6.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 6.5,
+                    "endTime": 6.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 7.333333492279053,
+                    "endTime": 8.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 9.333333015441895,
+                    "endTime": 9.333333015441895,
+                    "type": 0
+                },
+                {
+                    "startTime": 10.0,
+                    "endTime": 10.666666984558106,
+                    "type": 1
+                },
+                {
+                    "startTime": 11.666666984558106,
+                    "endTime": 11.666666984558106,
+                    "type": 0
+                },
+                {
+                    "startTime": 11.833333015441895,
+                    "endTime": 13.666666984558106,
+                    "type": 1
+                },
+                {
+                    "startTime": 15.333333015441895,
+                    "endTime": 15.333333015441895,
+                    "type": 0
+                },
+                {
+                    "startTime": 9.0,
+                    "endTime": 9.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 20.000001907348634,
+                    "endTime": 20.000001907348634,
+                    "type": 0
+                },
+                {
+                    "startTime": 15.0,
+                    "endTime": 15.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 15.833333969116211,
+                    "endTime": 15.833333969116211,
+                    "type": 0
+                },
+                {
+                    "startTime": 16.5,
+                    "endTime": 17.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 24.0,
+                    "endTime": 24.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 24.33333396911621,
+                    "endTime": 24.33333396911621,
+                    "type": 0
+                },
+                {
+                    "startTime": 25.666667938232423,
+                    "endTime": 25.666667938232423,
+                    "type": 0
+                },
+                {
+                    "startTime": 26.500001907348634,
+                    "endTime": 26.500001907348634,
+                    "type": 0
+                },
+                {
+                    "startTime": 28.666667938232423,
+                    "endTime": 28.666667938232423,
+                    "type": 0
+                },
+                {
+                    "startTime": 29.5,
+                    "endTime": 29.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 32.5,
+                    "endTime": 32.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 33.0,
+                    "endTime": 33.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 36.33333206176758,
+                    "endTime": 36.33333206176758,
+                    "type": 0
+                },
+                {
+                    "startTime": 37.66666793823242,
+                    "endTime": 37.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 40.16666793823242,
+                    "endTime": 40.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 39.66666793823242,
+                    "endTime": 39.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 41.66666793823242,
+                    "endTime": 41.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 43.83333206176758,
+                    "endTime": 43.83333206176758,
+                    "type": 0
+                },
+                {
+                    "startTime": 47.16666793823242,
+                    "endTime": 47.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 48.000003814697269,
+                    "endTime": 49.333335876464847,
+                    "type": 1
+                },
+                {
+                    "startTime": 51.000003814697269,
+                    "endTime": 51.000003814697269,
+                    "type": 0
+                },
+                {
+                    "startTime": 53.16666793823242,
+                    "endTime": 53.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 56.333335876464847,
+                    "endTime": 56.833335876464847,
+                    "type": 1
+                },
+                {
+                    "startTime": 57.33333206176758,
+                    "endTime": 57.33333206176758,
+                    "type": 0
+                },
+                {
+                    "startTime": 58.33333206176758,
+                    "endTime": 58.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 60.333335876464847,
+                    "endTime": 60.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 60.66667175292969,
+                    "endTime": 61.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 62.0,
+                    "endTime": 62.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 62.5,
+                    "endTime": 62.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 64.16666412353516,
+                    "endTime": 64.83333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 65.66667175292969,
+                    "endTime": 65.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 66.83333587646485,
+                    "endTime": 66.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 67.66667175292969,
+                    "endTime": 67.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 69.33333587646485,
+                    "endTime": 69.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 70.16666412353516,
+                    "endTime": 70.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 70.66666412353516,
+                    "endTime": 70.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 71.66667175292969,
+                    "endTime": 71.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 71.83333587646485,
+                    "endTime": 72.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 74.83333587646485,
+                    "endTime": 74.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 77.33607482910156,
+                    "endTime": 78.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 79.0,
+                    "endTime": 79.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.5,
+                    "endTime": 79.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.75,
+                    "endTime": 79.75,
+                    "type": 0
+                },
+                {
+                    "startTime": 80.16666412353516,
+                    "endTime": 80.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.16666412353516,
+                    "endTime": 79.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 81.25,
+                    "endTime": 81.25,
+                    "type": 0
+                },
+                {
+                    "startTime": 81.83333587646485,
+                    "endTime": 81.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 80.66667175292969,
+                    "endTime": 81.08333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 32.66666793823242,
+                    "endTime": 32.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 33.16666793823242,
+                    "endTime": 33.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 96.00000762939453,
+                    "endTime": 96.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 97.50000762939453,
+                    "endTime": 97.50000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 97.83333587646485,
+                    "endTime": 97.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 99.33334350585938,
+                    "endTime": 99.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 99.83334350585938,
+                    "endTime": 99.83334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 100.16667175292969,
+                    "endTime": 100.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 100.50000762939453,
+                    "endTime": 100.50000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 103.00000762939453,
+                    "endTime": 103.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 104.50000762939453,
+                    "endTime": 104.50000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 105.33333587646485,
+                    "endTime": 106.66666412353516,
+                    "type": 1
+                },
+                {
+                    "startTime": 110.00000762939453,
+                    "endTime": 110.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 111.16667175292969,
+                    "endTime": 111.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 112.00000762939453,
+                    "endTime": 113.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 114.0,
+                    "endTime": 114.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 115.83333587646485,
+                    "endTime": 115.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 114.83333587646485,
+                    "endTime": 115.16667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 116.33333587646485,
+                    "endTime": 116.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 119.66666412353516,
+                    "endTime": 119.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 121.0,
+                    "endTime": 121.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 123.0,
+                    "endTime": 123.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 124.00000762939453,
+                    "endTime": 124.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 125.66666412353516,
+                    "endTime": 126.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 125.16667175292969,
+                    "endTime": 125.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 126.5,
+                    "endTime": 126.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 127.66667175292969,
+                    "endTime": 127.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 128.6666717529297,
+                    "endTime": 128.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 129.3333282470703,
+                    "endTime": 129.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 130.6666717529297,
+                    "endTime": 130.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.0,
+                    "endTime": 133.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 131.5,
+                    "endTime": 131.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 131.83334350585938,
+                    "endTime": 131.83334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 132.1666717529297,
+                    "endTime": 132.1666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 132.5,
+                    "endTime": 132.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.6666717529297,
+                    "endTime": 133.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.8333282470703,
+                    "endTime": 134.8333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.25,
+                    "endTime": 134.25,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.6666717529297,
+                    "endTime": 134.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.25,
+                    "endTime": 135.25,
+                    "type": 0
+                },
+                {
+                    "startTime": 137.6666717529297,
+                    "endTime": 137.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 138.0,
+                    "endTime": 138.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 139.0,
+                    "endTime": 139.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 142.0,
+                    "endTime": 142.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 82.58333587646485,
+                    "endTime": 82.58333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 83.16666412353516,
+                    "endTime": 83.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 83.91667175292969,
+                    "endTime": 83.91667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 84.16666412353516,
+                    "endTime": 84.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 84.5,
+                    "endTime": 84.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 82.0,
+                    "endTime": 82.41666412353516,
+                    "type": 1
+                },
+                {
+                    "startTime": 83.33333587646485,
+                    "endTime": 83.75000762939453,
+                    "type": 1
+                }
+            ],
+            "trackEventList": [
+                {
+                    "startTime": 6.0,
+                    "endTime": 6.666666507720947,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -200.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 6.666666507720947,
+                    "endTime": 7.333333492279053,
+                    "type": 0,
+                    "startValue": -200.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 7.333333492279053,
+                    "endTime": 8.0,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": 0.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.666666984558106,
+                    "type": 0,
+                    "startValue": 0.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 10.0,
+                    "endTime": 10.670000076293946,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": 300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 10.670000076293946,
+                    "endTime": 11.329999923706055,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 14.000001907348633,
+                    "endTime": 14.666667938232422,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -200.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 16.5,
+                    "endTime": 17.0,
+                    "type": 0,
+                    "startValue": -200.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 32.5,
+                    "endTime": 32.66666793823242,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": 100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 32.66666793823242,
+                    "endTime": 32.833335876464847,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.0,
+                    "endTime": 33.16666793823242,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.16666793823242,
+                    "endTime": 33.33333206176758,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": -100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 42.000003814697269,
+                    "endTime": 42.66667175292969,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -250.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 48.000003814697269,
+                    "endTime": 49.333335876464847,
+                    "type": 0,
+                    "startValue": -250.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 50.0,
+                    "endTime": 51.0,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": 50.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 52.66666793823242,
+                    "endTime": 54.000003814697269,
+                    "type": 0,
+                    "startValue": 50.0,
+                    "endValue": -250.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 57.66666793823242,
+                    "endTime": 60.0,
+                    "type": 0,
+                    "startValue": -250.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 60.66667175292969,
+                    "endTime": 61.66667175292969,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -250.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 64.66667175292969,
+                    "endTime": 66.0,
+                    "type": 0,
+                    "startValue": -250.0,
+                    "endValue": 50.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 68.33333587646485,
+                    "endTime": 69.66666412353516,
+                    "type": 0,
+                    "startValue": 50.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 71.83333587646485,
+                    "endTime": 72.33333587646485,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 72.83333587646485,
+                    "endTime": 74.16666412353516,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 74.83333587646485,
+                    "endTime": 75.0,
+                    "type": 0,
+                    "startValue": -800.0,
+                    "endValue": -800.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 75.5,
+                    "endTime": 75.66667175292969,
+                    "type": 1,
+                    "startValue": 200.0,
+                    "endValue": 200.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 75.5,
+                    "endTime": 76.83333587646485,
+                    "type": 0,
+                    "startValue": 700.0,
+                    "endValue": -200.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 75.5,
+                    "endTime": 75.66666412353516,
+                    "type": 2,
+                    "startValue": -90.0,
+                    "endValue": -90.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 84.66666412353516,
+                    "endTime": 86.00000762939453,
+                    "type": 0,
+                    "startValue": -200.0,
+                    "endValue": 700.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 95.66667175292969,
+                    "type": 1,
+                    "startValue": 400.0,
+                    "endValue": -200.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 94.50000762939453,
+                    "type": 2,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 94.50000762939453,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -100.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 94.33334350585938,
+                    "endTime": 94.50000762939453,
+                    "type": 5,
+                    "startValue": 350.0,
+                    "endValue": 350.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 100.66666412353516,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -250.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 105.33333587646485,
+                    "endTime": 106.66667175292969,
+                    "type": 0,
+                    "startValue": -250.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 106.83333587646485,
+                    "endTime": 107.0,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 116.66667175292969,
+                    "endTime": 116.83333587646485,
+                    "type": 5,
+                    "startValue": 300.0,
+                    "endValue": 300.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 117.66666412353516,
+                    "endTime": 119.00000762939453,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -150.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 122.0,
+                    "endTime": 122.16667175292969,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 123.0,
+                    "type": 0,
+                    "startValue": -150.0,
+                    "endValue": -100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 135.5,
+                    "endTime": 135.6666717529297,
+                    "type": 5,
+                    "startValue": 350.0,
+                    "endValue": 350.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 142.0,
+                    "endTime": 142.33334350585938,
+                    "type": 0,
+                    "startValue": -1000.0,
+                    "endValue": -1000.0,
+                    "EasID": 0
+                }
+            ]
+        },
+        {
+            "noteList": [
+                {
+                    "startTime": 1.1666666269302369,
+                    "endTime": 1.1666666269302369,
+                    "type": 0
+                },
+                {
+                    "startTime": 1.3333333730697632,
+                    "endTime": 1.3333333730697632,
+                    "type": 0
+                },
+                {
+                    "startTime": 2.0,
+                    "endTime": 2.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 2.5,
+                    "endTime": 2.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 3.0,
+                    "endTime": 3.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 4.0,
+                    "endTime": 4.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 5.166666507720947,
+                    "endTime": 5.166666507720947,
+                    "type": 0
+                },
+                {
+                    "startTime": 5.5,
+                    "endTime": 5.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 6.0,
+                    "endTime": 6.666666507720947,
+                    "type": 1
+                },
+                {
+                    "startTime": 7.0,
+                    "endTime": 7.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 8.666666984558106,
+                    "endTime": 9.333333015441895,
+                    "type": 1
+                },
+                {
+                    "startTime": 10.666666984558106,
+                    "endTime": 10.666666984558106,
+                    "type": 0
+                },
+                {
+                    "startTime": 11.333333015441895,
+                    "endTime": 11.333333015441895,
+                    "type": 0
+                },
+                {
+                    "startTime": 11.75,
+                    "endTime": 11.75,
+                    "type": 0
+                },
+                {
+                    "startTime": 13.666666984558106,
+                    "endTime": 13.666666984558106,
+                    "type": 0
+                },
+                {
+                    "startTime": 14.0,
+                    "endTime": 14.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 10.333333969116211,
+                    "endTime": 10.333333969116211,
+                    "type": 0
+                },
+                {
+                    "startTime": 19.16666603088379,
+                    "endTime": 19.66666603088379,
+                    "type": 1
+                },
+                {
+                    "startTime": 20.33333396911621,
+                    "endTime": 20.83333396911621,
+                    "type": 1
+                },
+                {
+                    "startTime": 22.66666603088379,
+                    "endTime": 22.66666603088379,
+                    "type": 0
+                },
+                {
+                    "startTime": 17.66666603088379,
+                    "endTime": 17.66666603088379,
+                    "type": 0
+                },
+                {
+                    "startTime": 18.0,
+                    "endTime": 18.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 18.5,
+                    "endTime": 18.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 24.166667938232423,
+                    "endTime": 24.166667938232423,
+                    "type": 0
+                },
+                {
+                    "startTime": 24.500001907348634,
+                    "endTime": 24.500001907348634,
+                    "type": 0
+                },
+                {
+                    "startTime": 28.33333396911621,
+                    "endTime": 28.33333396911621,
+                    "type": 0
+                },
+                {
+                    "startTime": 26.0,
+                    "endTime": 26.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 29.166667938232423,
+                    "endTime": 29.166667938232423,
+                    "type": 0
+                },
+                {
+                    "startTime": 31.0,
+                    "endTime": 31.66666603088379,
+                    "type": 1
+                },
+                {
+                    "startTime": 33.5,
+                    "endTime": 33.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 32.5,
+                    "endTime": 32.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 36.0,
+                    "endTime": 36.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 33.66666793823242,
+                    "endTime": 35.33333206176758,
+                    "type": 1
+                },
+                {
+                    "startTime": 37.5,
+                    "endTime": 37.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 39.0,
+                    "endTime": 39.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 39.83333206176758,
+                    "endTime": 39.83333206176758,
+                    "type": 0
+                },
+                {
+                    "startTime": 40.16666793823242,
+                    "endTime": 40.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 37.833335876464847,
+                    "endTime": 37.833335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 39.333335876464847,
+                    "endTime": 39.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 40.5,
+                    "endTime": 40.83333206176758,
+                    "type": 1
+                },
+                {
+                    "startTime": 42.0,
+                    "endTime": 42.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 43.5,
+                    "endTime": 43.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 44.5,
+                    "endTime": 44.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 49.66666793823242,
+                    "endTime": 49.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 45.333335876464847,
+                    "endTime": 46.66666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 50.000003814697269,
+                    "endTime": 51.000003814697269,
+                    "type": 1
+                },
+                {
+                    "startTime": 51.833335876464847,
+                    "endTime": 51.833335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 51.333335876464847,
+                    "endTime": 51.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 53.5,
+                    "endTime": 54.16666793823242,
+                    "type": 1
+                },
+                {
+                    "startTime": 56.16667175292969,
+                    "endTime": 56.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 55.0,
+                    "endTime": 55.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 57.0,
+                    "endTime": 57.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 59.66666793823242,
+                    "endTime": 60.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 61.66666793823242,
+                    "endTime": 61.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 63.833335876464847,
+                    "endTime": 63.833335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 67.0,
+                    "endTime": 67.5,
+                    "type": 1
+                },
+                {
+                    "startTime": 68.0,
+                    "endTime": 68.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 71.0,
+                    "endTime": 71.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 72.16667175292969,
+                    "endTime": 72.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 72.33333587646485,
+                    "endTime": 72.5,
+                    "type": 1
+                },
+                {
+                    "startTime": 75.0,
+                    "endTime": 75.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 78.0,
+                    "endTime": 78.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.33333587646485,
+                    "endTime": 79.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.66667175292969,
+                    "endTime": 79.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.83333587646485,
+                    "endTime": 79.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 79.08333587646485,
+                    "endTime": 79.08333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 83.83333587646485,
+                    "endTime": 83.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 81.16667175292969,
+                    "endTime": 81.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 81.91666412353516,
+                    "endTime": 81.91666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 81.33333587646485,
+                    "endTime": 81.75,
+                    "type": 1
+                },
+                {
+                    "startTime": 32.66666793823242,
+                    "endTime": 32.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 96.33334350585938,
+                    "endTime": 96.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 97.66667175292969,
+                    "endTime": 97.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 98.16666412353516,
+                    "endTime": 98.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 96.66667175292969,
+                    "endTime": 97.16667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 98.50000762939453,
+                    "endTime": 98.50000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 99.00000762939453,
+                    "endTime": 99.33334350585938,
+                    "type": 1
+                },
+                {
+                    "startTime": 99.66667175292969,
+                    "endTime": 99.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 101.66667175292969,
+                    "endTime": 101.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 102.0,
+                    "endTime": 102.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 103.66666412353516,
+                    "endTime": 103.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 107.16667175292969,
+                    "endTime": 107.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 108.00000762939453,
+                    "endTime": 109.33334350585938,
+                    "type": 1
+                },
+                {
+                    "startTime": 110.16667175292969,
+                    "endTime": 110.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 110.66667175292969,
+                    "endTime": 110.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 111.33333587646485,
+                    "endTime": 111.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 111.83333587646485,
+                    "endTime": 111.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 112.66666412353516,
+                    "endTime": 113.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 114.0,
+                    "endTime": 114.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 114.33333587646485,
+                    "endTime": 114.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 114.5,
+                    "endTime": 114.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 115.66667175292969,
+                    "endTime": 115.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 118.0,
+                    "endTime": 118.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 118.83333587646485,
+                    "endTime": 118.83333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 120.0,
+                    "endTime": 120.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 122.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 123.33333587646485,
+                    "endTime": 123.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 124.16667175292969,
+                    "endTime": 124.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 124.33334350585938,
+                    "endTime": 124.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 125.50000762939453,
+                    "endTime": 125.50000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 126.33332824707031,
+                    "endTime": 126.33332824707031,
+                    "type": 0
+                },
+                {
+                    "startTime": 128.1666717529297,
+                    "endTime": 128.1666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 129.0,
+                    "endTime": 129.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 129.5,
+                    "endTime": 129.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 130.33334350585938,
+                    "endTime": 130.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 130.6666717529297,
+                    "endTime": 130.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 131.0,
+                    "endTime": 131.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 132.3333282470703,
+                    "endTime": 132.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 132.8333282470703,
+                    "endTime": 132.8333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 131.6666717529297,
+                    "endTime": 131.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.1666717529297,
+                    "endTime": 133.1666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.5833282470703,
+                    "endTime": 133.5833282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.4166717529297,
+                    "endTime": 133.4166717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.1666717529297,
+                    "endTime": 134.1666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.3333282470703,
+                    "endTime": 134.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.75,
+                    "endTime": 134.75,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.1666717529297,
+                    "endTime": 135.1666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.3333282470703,
+                    "endTime": 135.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 138.5,
+                    "endTime": 138.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 139.6666717529297,
+                    "endTime": 142.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 82.5,
+                    "endTime": 82.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 83.25,
+                    "endTime": 83.25,
+                    "type": 0
+                },
+                {
+                    "startTime": 84.00000762939453,
+                    "endTime": 84.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 84.33333587646485,
+                    "endTime": 84.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 84.66667175292969,
+                    "endTime": 85.66666412353516,
+                    "type": 1
+                },
+                {
+                    "startTime": 82.66666412353516,
+                    "endTime": 83.08333587646485,
+                    "type": 1
+                }
+            ],
+            "trackEventList": [
+                {
+                    "startTime": 6.0,
+                    "endTime": 6.666666507720947,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 0.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 6.670000076293945,
+                    "endTime": 7.333333492279053,
+                    "type": 0,
+                    "startValue": 0.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 7.333333492279053,
+                    "endTime": 8.0,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 200.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.666666984558106,
+                    "type": 0,
+                    "startValue": 200.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 8.666666984558106,
+                    "endTime": 9.333333015441895,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 9.333333015441895,
+                    "endTime": 10.0,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 14.000001907348633,
+                    "endTime": 14.666667938232422,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 200.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 19.16666603088379,
+                    "endTime": 19.66666603088379,
+                    "type": 0,
+                    "startValue": 200.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 32.5,
+                    "endTime": 32.66666793823242,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 32.66666793823242,
+                    "endTime": 32.833335876464847,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": 100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.5,
+                    "endTime": 33.66666793823242,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.66666793823242,
+                    "endTime": 33.83333206176758,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 42.000003814697269,
+                    "endTime": 42.66667175292969,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 250.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 45.333335876464847,
+                    "endTime": 46.66666793823242,
+                    "type": 0,
+                    "startValue": 250.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 50.000003814697269,
+                    "endTime": 51.0,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 250.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 54.0,
+                    "endTime": 55.33333206176758,
+                    "type": 0,
+                    "startValue": 250.0,
+                    "endValue": -50.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 57.66666793823242,
+                    "endTime": 60.0,
+                    "type": 0,
+                    "startValue": -50.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 60.66666793823242,
+                    "endTime": 61.66667175292969,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -50.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 63.333335876464847,
+                    "endTime": 64.66667175292969,
+                    "type": 0,
+                    "startValue": -50.0,
+                    "endValue": 250.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 68.33333587646485,
+                    "endTime": 69.66667175292969,
+                    "type": 0,
+                    "startValue": 250.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 71.33333587646485,
+                    "endTime": 71.83333587646485,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 72.83333587646485,
+                    "endTime": 74.16666412353516,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 75.0,
+                    "endTime": 75.16666412353516,
+                    "type": 0,
+                    "startValue": 800.0,
+                    "endValue": 800.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 75.5,
+                    "endTime": 75.66666412353516,
+                    "type": 1,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 75.5,
+                    "endTime": 76.83333587646485,
+                    "type": 0,
+                    "startValue": 700.0,
+                    "endValue": -200.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 75.5,
+                    "endTime": 75.66666412353516,
+                    "type": 2,
+                    "startValue": -90.0,
+                    "endValue": -90.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 84.66667175292969,
+                    "endTime": 86.0,
+                    "type": 0,
+                    "startValue": -200.0,
+                    "endValue": 700.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 95.66666412353516,
+                    "type": 1,
+                    "startValue": 400.0,
+                    "endValue": -200.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 94.50000762939453,
+                    "type": 2,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 94.50000762939453,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 100.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 94.33333587646485,
+                    "endTime": 94.50000762939453,
+                    "type": 5,
+                    "startValue": 350.0,
+                    "endValue": 350.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 96.00000762939453,
+                    "endTime": 100.66666412353516,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 250.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 108.00000762939453,
+                    "endTime": 109.33334350585938,
+                    "type": 0,
+                    "startValue": 250.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 109.33334350585938,
+                    "endTime": 109.50000762939453,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 116.66667175292969,
+                    "endTime": 116.83333587646485,
+                    "type": 5,
+                    "startValue": 300.0,
+                    "endValue": 300.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 117.66667175292969,
+                    "endTime": 119.0,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 150.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 123.0,
+                    "type": 0,
+                    "startValue": 150.0,
+                    "endValue": 100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 122.33334350585938,
+                    "endTime": 122.50000762939453,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 135.5,
+                    "endTime": 135.6666717529297,
+                    "type": 5,
+                    "startValue": 350.0,
+                    "endValue": 350.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 142.0,
+                    "endTime": 142.33334350585938,
+                    "type": 0,
+                    "startValue": 1000.0,
+                    "endValue": 1000.0,
+                    "EasID": 0
+                }
+            ]
+        },
+        {
+            "noteList": [
+                {
+                    "startTime": 5.333333492279053,
+                    "endTime": 5.333333492279053,
+                    "type": 0
+                },
+                {
+                    "startTime": 7.666666507720947,
+                    "endTime": 7.666666507720947,
+                    "type": 0
+                },
+                {
+                    "startTime": 7.3333330154418949,
+                    "endTime": 7.3333330154418949,
+                    "type": 0
+                },
+                {
+                    "startTime": 17.66666603088379,
+                    "endTime": 17.66666603088379,
+                    "type": 0
+                },
+                {
+                    "startTime": 18.33333396911621,
+                    "endTime": 18.33333396911621,
+                    "type": 0
+                },
+                {
+                    "startTime": 18.83333396911621,
+                    "endTime": 18.83333396911621,
+                    "type": 0
+                },
+                {
+                    "startTime": 23.333335876464845,
+                    "endTime": 24.000001907348634,
+                    "type": 1
+                },
+                {
+                    "startTime": 27.166667938232423,
+                    "endTime": 27.83333396911621,
+                    "type": 1
+                },
+                {
+                    "startTime": 29.000001907348634,
+                    "endTime": 29.000001907348634,
+                    "type": 0
+                },
+                {
+                    "startTime": 30.666667938232423,
+                    "endTime": 30.666667938232423,
+                    "type": 0
+                },
+                {
+                    "startTime": 32.16666793823242,
+                    "endTime": 32.16666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 33.5,
+                    "endTime": 33.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 33.66666793823242,
+                    "endTime": 35.33333206176758,
+                    "type": 1
+                },
+                {
+                    "startTime": 37.333335876464847,
+                    "endTime": 37.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 41.333335876464847,
+                    "endTime": 41.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 44.333335876464847,
+                    "endTime": 44.333335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 44.66666793823242,
+                    "endTime": 46.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 51.66666793823242,
+                    "endTime": 51.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 52.66666793823242,
+                    "endTime": 52.66666793823242,
+                    "type": 0
+                },
+                {
+                    "startTime": 53.5,
+                    "endTime": 54.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 55.833335876464847,
+                    "endTime": 55.833335876464847,
+                    "type": 0
+                },
+                {
+                    "startTime": 57.0,
+                    "endTime": 57.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 59.000003814697269,
+                    "endTime": 60.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 60.66666793823242,
+                    "endTime": 61.333335876464847,
+                    "type": 1
+                },
+                {
+                    "startTime": 62.0,
+                    "endTime": 62.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 62.833335876464847,
+                    "endTime": 63.333335876464847,
+                    "type": 1
+                },
+                {
+                    "startTime": 63.66667175292969,
+                    "endTime": 63.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 65.66667175292969,
+                    "endTime": 65.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 66.0,
+                    "endTime": 66.5,
+                    "type": 1
+                },
+                {
+                    "startTime": 68.33333587646485,
+                    "endTime": 70.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 72.66667175292969,
+                    "endTime": 72.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 72.83333587646485,
+                    "endTime": 74.66667175292969,
+                    "type": 1
+                },
+                {
+                    "startTime": 75.16666412353516,
+                    "endTime": 75.16666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 87.0,
+                    "endTime": 87.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 87.16666412353516,
+                    "endTime": 89.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 89.91667175292969,
+                    "endTime": 89.91667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 91.16667175292969,
+                    "endTime": 91.16667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 91.33333587646485,
+                    "endTime": 92.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 101.33334350585938,
+                    "endTime": 101.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 103.33333587646485,
+                    "endTime": 103.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 107.0,
+                    "endTime": 107.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 107.33333587646485,
+                    "endTime": 109.33333587646485,
+                    "type": 1
+                },
+                {
+                    "startTime": 110.50000762939453,
+                    "endTime": 110.50000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 111.00000762939453,
+                    "endTime": 111.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 111.66667175292969,
+                    "endTime": 111.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 113.66666412353516,
+                    "endTime": 113.66666412353516,
+                    "type": 0
+                },
+                {
+                    "startTime": 115.33333587646485,
+                    "endTime": 115.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 118.33333587646485,
+                    "endTime": 118.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 119.33333587646485,
+                    "endTime": 119.33333587646485,
+                    "type": 0
+                },
+                {
+                    "startTime": 119.66667175292969,
+                    "endTime": 119.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 121.66667175292969,
+                    "endTime": 121.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 124.00000762939453,
+                    "endTime": 124.00000762939453,
+                    "type": 0
+                },
+                {
+                    "startTime": 124.66667175292969,
+                    "endTime": 124.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 125.33334350585938,
+                    "endTime": 125.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 126.0,
+                    "endTime": 126.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 126.66667175292969,
+                    "endTime": 126.66667175292969,
+                    "type": 0
+                },
+                {
+                    "startTime": 127.33332824707031,
+                    "endTime": 127.33332824707031,
+                    "type": 0
+                },
+                {
+                    "startTime": 128.0,
+                    "endTime": 128.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 128.3333282470703,
+                    "endTime": 128.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 129.3333282470703,
+                    "endTime": 129.3333282470703,
+                    "type": 0
+                },
+                {
+                    "startTime": 129.6666717529297,
+                    "endTime": 130.0,
+                    "type": 1
+                },
+                {
+                    "startTime": 131.33334350585938,
+                    "endTime": 131.33334350585938,
+                    "type": 0
+                },
+                {
+                    "startTime": 132.6666717529297,
+                    "endTime": 132.6666717529297,
+                    "type": 0
+                },
+                {
+                    "startTime": 133.0,
+                    "endTime": 133.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 132.0,
+                    "endTime": 132.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.0,
+                    "endTime": 134.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 134.5,
+                    "endTime": 134.5,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.0,
+                    "endTime": 135.0,
+                    "type": 0
+                },
+                {
+                    "startTime": 135.5,
+                    "endTime": 137.0,
+                    "type": 1
+                }
+            ],
+            "trackEventList": [
+                {
+                    "startTime": -2.0,
+                    "endTime": 0.0,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 0.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 0.0,
+                    "endTime": 0.0,
+                    "type": 0,
+                    "startValue": 650.0,
+                    "endValue": 650.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 0.05000000074505806,
+                    "endTime": 0.05000000074505806,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 3.3333332538604738,
+                    "endTime": 4.0,
+                    "type": 0,
+                    "startValue": 650.0,
+                    "endValue": 300.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 6.0,
+                    "endTime": 6.666666507720947,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 200.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 6.666666507720947,
+                    "endTime": 7.333333492279053,
+                    "type": 0,
+                    "startValue": 200.0,
+                    "endValue": 300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 7.333333492279053,
+                    "endTime": 8.0,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 400.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.666666984558106,
+                    "type": 0,
+                    "startValue": 400.0,
+                    "endValue": 300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 8.0,
+                    "endTime": 8.666666984558106,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 0.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 8.670000076293946,
+                    "endTime": 8.670000076293946,
+                    "type": 0,
+                    "startValue": 650.0,
+                    "endValue": 650.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 12.670000076293946,
+                    "endTime": 12.670000076293946,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 300.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 12.670000076293946,
+                    "endTime": 12.670000076293946,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 12.829999923706055,
+                    "endTime": 12.829999923706055,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.0,
+                    "endTime": 13.0,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.170000076293946,
+                    "endTime": 13.170000076293946,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.329999923706055,
+                    "endTime": 13.329999923706055,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.420000076293946,
+                    "endTime": 13.420000076293946,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.5,
+                    "endTime": 13.5,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.579999923706055,
+                    "endTime": 13.579999923706055,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.670000076293946,
+                    "endTime": 13.670000076293946,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.75,
+                    "endTime": 13.75,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.829999923706055,
+                    "endTime": 13.829999923706055,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 13.920000076293946,
+                    "endTime": 13.920000076293946,
+                    "type": 4,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 14.0,
+                    "endTime": 14.0,
+                    "type": 4,
+                    "startValue": 1.0,
+                    "endValue": 1.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 14.000001907348633,
+                    "endTime": 14.666667938232422,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 400.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 23.33333396911621,
+                    "endTime": 24.000001907348634,
+                    "type": 0,
+                    "startValue": 400.0,
+                    "endValue": 100.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 24.0,
+                    "endTime": 24.66666603088379,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 400.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 27.166667938232423,
+                    "endTime": 27.83333396911621,
+                    "type": 0,
+                    "startValue": 400.0,
+                    "endValue": 300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.5,
+                    "endTime": 33.66666793823242,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 100.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 33.66666793823242,
+                    "endTime": 33.833335876464847,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": 300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 39.333335876464847,
+                    "endTime": 40.0,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 450.0,
+                    "EasID": 11
+                },
+                {
+                    "startTime": 39.83333206176758,
+                    "endTime": 40.16666793823242,
+                    "type": 2,
+                    "startValue": 0.0,
+                    "endValue": -15.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 40.16666793823242,
+                    "endTime": 40.5,
+                    "type": 2,
+                    "startValue": -15.0,
+                    "endValue": 0.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 40.5,
+                    "endTime": 41.16666793823242,
+                    "type": 0,
+                    "startValue": 450.0,
+                    "endValue": 300.0,
+                    "EasID": 11
+                },
+                {
+                    "startTime": 42.000003814697269,
+                    "endTime": 42.66667175292969,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 450.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 44.66666793823242,
+                    "endTime": 45.66666793823242,
+                    "type": 0,
+                    "startValue": 450.0,
+                    "endValue": 0.0,
+                    "EasID": 5
+                },
+                {
+                    "startTime": 45.66667175292969,
+                    "endTime": 46.66666793823242,
+                    "type": 0,
+                    "startValue": 0.0,
+                    "endValue": 300.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 50.000003814697269,
+                    "endTime": 51.0,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 450.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 55.333335876464847,
+                    "endTime": 56.66666793823242,
+                    "type": 0,
+                    "startValue": 450.0,
+                    "endValue": 150.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 57.66666793823242,
+                    "endTime": 60.0,
+                    "type": 0,
+                    "startValue": 150.0,
+                    "endValue": 300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 60.66666793823242,
+                    "endTime": 61.66667175292969,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 150.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 62.0,
+                    "endTime": 63.333335876464847,
+                    "type": 0,
+                    "startValue": 150.0,
+                    "endValue": 450.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 68.33333587646485,
+                    "endTime": 69.66666412353516,
+                    "type": 0,
+                    "startValue": 450.0,
+                    "endValue": 300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 71.33333587646485,
+                    "endTime": 71.83333587646485,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 71.83333587646485,
+                    "endTime": 72.33333587646485,
+                    "type": 0,
+                    "startValue": 100.0,
+                    "endValue": -100.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 72.33333587646485,
+                    "endTime": 72.83333587646485,
+                    "type": 0,
+                    "startValue": -100.0,
+                    "endValue": -300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 72.83333587646485,
+                    "endTime": 74.16666412353516,
+                    "type": 0,
+                    "startValue": -300.0,
+                    "endValue": 300.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 75.16666412353516,
+                    "endTime": 75.33333587646485,
+                    "type": 0,
+                    "startValue": 1000.0,
+                    "endValue": 1000.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 85.5,
+                    "endTime": 86.0,
+                    "type": 2,
+                    "startValue": 90.0,
+                    "endValue": 90.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 85.5,
+                    "endTime": 86.83333587646485,
+                    "type": 0,
+                    "startValue": -700.0,
+                    "endValue": 200.0,
+                    "EasID": 6
+                },
+                {
+                    "startTime": 85.5,
+                    "endTime": 86.0,
+                    "type": 1,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 94.0,
+                    "endTime": 95.33334350585938,
+                    "type": 0,
+                    "startValue": 200.0,
+                    "endValue": -700.0,
+                    "EasID": 4
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 100.66666412353516,
+                    "type": 0,
+                    "startValue": 700.0,
+                    "endValue": 450.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 96.16667175292969,
+                    "type": 1,
+                    "startValue": -200.0,
+                    "endValue": -200.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 96.16667175292969,
+                    "type": 2,
+                    "startValue": 0.0,
+                    "endValue": 0.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 96.0,
+                    "endTime": 96.16666412353516,
+                    "type": 5,
+                    "startValue": 350.0,
+                    "endValue": 350.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 107.33333587646485,
+                    "endTime": 108.33333587646485,
+                    "type": 0,
+                    "startValue": 450.0,
+                    "endValue": 0.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 108.33333587646485,
+                    "endTime": 109.33333587646485,
+                    "type": 0,
+                    "startValue": 0.0,
+                    "endValue": 300.0,
+                    "EasID": 1
+                },
+                {
+                    "startTime": 109.33333587646485,
+                    "endTime": 109.5,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 113.66667175292969,
+                    "endTime": 114.33334350585938,
+                    "type": 0,
+                    "startValue": 250.0,
+                    "endValue": 300.0,
+                    "EasID": 26
+                },
+                {
+                    "startTime": 115.33334350585938,
+                    "endTime": 116.00000762939453,
+                    "type": 0,
+                    "startValue": 250.0,
+                    "endValue": 300.0,
+                    "EasID": 26
+                },
+                {
+                    "startTime": 116.66667175292969,
+                    "endTime": 116.83333587646485,
+                    "type": 5,
+                    "startValue": 300.0,
+                    "endValue": 300.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 117.66667175292969,
+                    "endTime": 119.0,
+                    "type": 0,
+                    "startValue": 300.0,
+                    "endValue": 450.0,
+                    "EasID": 3
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 122.5,
+                    "type": 5,
+                    "startValue": 500.0,
+                    "endValue": 500.0,
+                    "EasID": 0
+                },
+                {
+                    "startTime": 122.33333587646485,
+                    "endTime": 123.00000762939453,
+                    "type": 0,
+                    "startValue": 450.0,
+                    "endValue": 300.0,
+                    "EasID": 2
+                },
+                {
+                    "startTime": 135.5,
+                    "endTime": 137.5,
+                    "type": 1,
+                    "startValue": -200.0,
+                    "endValue": 400.0,
+                    "EasID": 4
+                }
+            ]
+        }
+    ]
+}
